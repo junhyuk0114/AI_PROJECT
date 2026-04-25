@@ -5,3 +5,4 @@ openai
 python-multipart
 python-dotenv
 mysql-connector-python
+nest_asyncio
